@@ -37,13 +37,13 @@ public class Launcher extends Application {
         drone.setLogToConsole(true);
 
         //Tries to connect to Tello Drone
-//        if (!drone.connect()) {
-//            System.out.println("Could not connect to Tello.");
-//            return;
-//        }
+        if (!drone.connect()) {
+            System.out.println("Could not connect to Tello.");
+            return;
+        }
 
-//        System.out.println("Battery: " + drone.getBatteryPercentage());
-//        drone.streamOn();
+        System.out.println("Battery: " + drone.getBatteryPercentage());
+        drone.streamOn();
 
         //Area for all text areas in the code
         userGuideText.setPrefSize(265, 375);
