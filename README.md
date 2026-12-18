@@ -1,3 +1,3 @@
-https://www.reddit.com/r/github/comments/1at9br4/i_am_new_to_github_and_i_have_lots_to_say/
+This is a project made at Roskilde University, in Denmark.
 
-How I fell about using GitHub as a regular tard
+The only requirements to use this software is a Tello3 Drone, made by Ryze.
