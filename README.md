@@ -10,4 +10,4 @@ VM options: -Djava.library.path=native --enable-native-access=ALL-UNNAMED
 
 Main class: com.example.dronegui.Launcher
 
-Working directory: $MODULE_WORKING_DIR$
+Working directory: $MODULE\_WORKING\_DIR$
